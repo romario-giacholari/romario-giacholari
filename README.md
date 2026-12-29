@@ -1,3 +1,3 @@
 ### Hi there 👋
-I am a software engineer in the UK.
+I am a Software Engineer based in England
 If you want to find out more about me, check my website https://giacholari.pages.dev
